@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title><%= cv.personal.fName %> <%= cv.personal.lName %> – CV</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+    <main class="main">
+
+        <!-- Päis -->
+        <header class="header">
+
+            <div class="profile">
+                <img src="<%= cv.personal.profileImage %>" alt="Profiilipilt">
+            </div>
+
+            <div class="name-block">
+                <h1>
+                    <%= cv.personal.fName %><br>
+                    <%= cv.personal.lName %>
+                </h1>
+
+                <p><strong><%= cv.personal.title %></strong></p>
+                <p>Vanus: <%= cv.personal.age %></p>
+            </div>
+
+            <div class="contact">
+                <p>
+                    <i class="fa-solid fa-location-arrow"></i>
+                    <%= cv.personal.address %>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    <%= cv.personal.phone %>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <%= cv.personal.email %>
+                </p>
+            </div>
+
+        </header>
+
+        <!-- Minust -->
+        <section>
+            <h2>MINUST</h2>
+
+            <p><%= cv.personal.about %></p>
+        </section>
+
+        <!-- Töökogemus -->
+        <section>
+            <h2>TÖÖKOGEMUS</h2>
+
+            <% cv.experience.forEach(job => { %>
+
+                <div class="experience-row">
+
+                    <div class="exp-left">
+                        <%= job.company %><br>
+                        <%= job.period %>
+                    </div>
+
+                    <div class="exp-right">
+                        <strong><%= job.position %></strong><br>
+                        <%= job.description %>
+                    </div>
+
+                </div>
+
+            <% }) %>
+
+        </section>
+
+        <!-- Haridus -->
+        <section>
+            <h2>HARIDUS</h2>
+
+            <% cv.education.forEach(edu => { %>
+
+                <div class="education-row">
+
+                    <div class="edu-left">
+                        <strong><%= edu.school %></strong> –
+                        <%= edu.degree %><br>
+                        <%= edu.period %>
+                    </div>
+
+                    <div class="edu-right">
+                        <%= edu.description %>
+                    </div>
+
+                </div>
+
+            <% }) %>
+
+        </section>
+
+        <!-- Oskused -->
+        <section>
+            <h2>OSKUSED</h2>
+
+            <ul class="skills">
+
+                <% cv.skills.soft.forEach(skill => { %>
+                    <li><%= skill %></li>
+                <% }) %>
+
+            </ul>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="app.js"></script>
+<script src="profile.js"></script>
+</body>
+</html>

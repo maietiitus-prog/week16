@@ -1,0 +1,60 @@
+
+{
+  "personal": {
+    "fName": "Maie",
+    "lName": "Tiitus",
+    "age": 31,
+    "title": "Raamatupidaja",
+    "email": "maie.tiitus@gmail.ee",
+    "phone": "+372 55 845 965",
+    "address": "Kungla 6 Rakvere, Eesti",
+    "profileImage": "images/01.jpg",
+    "about": "Olen kohusetundlik ja täpne raamatupidaja, keda iseloomustavad analüütiline mõtlemine, hea organiseerimisoskus ja vastutustundlik suhtumine töösse. Mul on kogemus finantsdokumentide töötlemise, raamatupidamiskannete tegemise, andmete kontrollimise ning finantsarvestuse korraldamisega. Pean oluliseks täpsust, korrektsust ja tähtaegadest kinnipidamist."
+  },
+
+  "experience": [
+    {
+      "position": "Raamatupidaja",
+      "company": "Xolo OÜ",
+      "period": "Jaanuar 2009 – jaanuar 2013",
+      "description": "Tegelesin raamatupidamisdokumentide koostamise, töötlemise ja kontrollimisega. Osalesin finantsaruannete koostamisel ning igapäevaste raamatupidamistoimingute läbiviimisel."
+    },
+    {
+      "position": "Raamatupidaja",
+      "company": "Protsess OÜ",
+      "period": "Veebruar 2013 – jaanuar 2020",
+      "description": "Tegelesin raamatupidamisdokumentide koostamise, töötlemise ja kontrollimisega. Osalesin finantsaruannete koostamisel ning igapäevaste raamatupidamistoimingute läbiviimisel."
+    },
+    {
+      "position": "Raamatupidaja",
+      "company": "Askendo OÜ",
+      "period": "Veebruar 2020 – praeguseni",
+      "description": "Tegelesin raamatupidamisdokumentide koostamise, töötlemise ja kontrollimisega. Osalesin finantsaruannete koostamisel ning igapäevaste raamatupidamistoimingute läbiviimisel."
+    }
+  ],
+
+  "education": [
+    {
+      "school": "TalTech",
+      "degree": "Raamatupidaja-finantsist",
+      "period": "2008–2011",
+      "description": "Õpingute käigus omandasin teadmised finantsaruandlusest, raamatupidamise korraldamisest ja majandusandmete analüüsimisest."
+    },
+    {
+      "school": "Rakvere Gümnaasium",
+      "degree": "Loodus- ja reaalained",
+      "period": "2005–2008",
+      "description": "Omandasin tugeva põhja matemaatikas, majanduses ja ettevõtluse alustes. Osalesin aktiivselt kooli projektides ja ühistegevustes, arendades vastutustunnet, koostööoskust ning analüütilist mõtlemist."
+    }
+  ],
+
+  "skills": {
+    "soft": [
+      "Tähelepanelikkus",
+      "Vastutustunne ja usaldusväärsus",
+      "Hea organiseerimisvõime",
+      "Iseseisvus ja algatusvõime",
+      "Kohusetundlikkus ja järjepidevus"
+    ]
+  }
+}
